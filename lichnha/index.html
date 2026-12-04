@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<title>Chính sách bảo mật – Lịch Nhà</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#faf8f4; --bg2:#f2ede4; --ink:#2c2416; --muted:#7a6e5e;
+    --gold:#c4933c; --border:#e0d8cc; --radius:12px; --max:680px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1a1710; --bg2:#231f16; --ink:#f0ebe0; --muted:#9e9080; --gold:#d4a84b; --border:#3a3328; color-scheme:dark; }
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px; line-height:1.7;
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+  }
+  .wrapper { max-width:var(--max); margin:0 auto; padding-block:60px 80px; }
+  .header { margin-bottom:48px; }
+  .app-badge {
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:999px; padding:8px 16px 8px 10px; margin-bottom:24px;
+  }
+  .app-icon {
+    width:32px; height:32px; border-radius:8px; background:var(--ink);
+    display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;
+  }
+  .app-name { font-size:13px; font-weight:600; color:var(--ink); }
+  .app-platform { font-size:11px; color:var(--muted); margin-top:1px; }
+  h1 { font-size:28px; font-weight:800; letter-spacing:-0.5px; margin-bottom:10px; }
+  .subtitle { color:var(--muted); font-size:14px; }
+  .highlight {
+    background:var(--bg2); border:1px solid var(--border); border-left:3px solid var(--gold);
+    border-radius:var(--radius); padding:16px 20px; margin-bottom:40px;
+    font-size:14px; color:var(--muted);
+  }
+  .highlight strong { color:var(--ink); }
+  section { margin-bottom:36px; }
+  h2 { font-size:15px; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+  p { font-size:15px; color:var(--ink); margin-bottom:10px; }
+  p:last-child { margin-bottom:0; }
+  ul { padding-left:20px; }
+  ul li { font-size:15px; color:var(--ink); margin-bottom:6px; }
+  .api-table { width:100%; border-collapse:collapse; font-size:14px; }
+  .api-table th {
+    text-align:left; font-size:11px; font-weight:700; letter-spacing:0.8px;
+    text-transform:uppercase; color:var(--muted); padding:8px 12px;
+    background:var(--bg2); border-bottom:1px solid var(--border);
+  }
+  .api-table td { padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  .api-table tr:last-child td { border-bottom:none; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .tag-local { background:#d4f4dd; color:#1a6630; }
+  @media (prefers-color-scheme:dark) { .tag-local { background:#1a3322; color:#5dd888; } }
+  hr { border:none; border-top:1px solid var(--border); margin:40px 0; }
+  .contact { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
+  .contact h2 { margin-bottom:8px; }
+  .contact a { color:var(--gold); text-decoration:none; }
+  .contact a:hover { text-decoration:underline; }
+  footer { margin-top:48px; font-size:13px; color:var(--muted); }
+  footer a { color:var(--gold); text-decoration:none; }
+</style>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <div class="app-badge">
+      <div class="app-icon">🏮</div>
+      <div>
+        <div class="app-name">Lịch Nhà</div>
+        <div class="app-platform">iOS App</div>
+      </div>
+    </div>
+    <h1>Chính sách bảo mật</h1>
+    <p class="subtitle">Có hiệu lực từ 04/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 04/12/2026</p>
+  </div>
+
+  <div class="highlight">
+    <strong>Tóm tắt:</strong> Lịch Nhà không thu thập, không lưu trữ trên server, và không chia sẻ bất kỳ dữ liệu cá nhân nào. Mọi dữ liệu chỉ tồn tại trên thiết bị của bạn.
+  </div>
+
+  <section>
+    <h2>1. Thông tin chúng tôi không thu thập</h2>
+    <p>Lịch Nhà hoạt động <strong>hoàn toàn offline</strong>, không có server backend. Chúng tôi <strong>không thu thập</strong> bất kỳ thông tin nào về bạn, bao gồm:</p>
+    <ul>
+      <li>Tên, email, số điện thoại hay bất kỳ thông tin định danh nào</li>
+      <li>Dữ liệu sự kiện, lịch nhắc hay ghi chú bạn tạo trong app</li>
+      <li>Dữ liệu vị trí, thiết bị hay hành vi sử dụng</li>
+      <li>Dữ liệu phân tích hay crash reports</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Dữ liệu lưu trên thiết bị</h2>
+    <p>Các thông tin sau chỉ được lưu <strong>cục bộ trên thiết bị của bạn</strong> và không bao giờ rời khỏi thiết bị:</p>
+    <div style="overflow-x:auto; margin-top:12px;">
+      <table class="api-table">
+        <thead><tr><th>Dữ liệu</th><th>Mục đích</th><th>Lưu trữ</th></tr></thead>
+        <tbody>
+          <tr><td>Tên hiển thị</td><td>Hiển thị lời chào trong app</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+          <tr><td>Vùng miền</td><td>Tuỳ chỉnh tên sự kiện theo vùng</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+          <tr><td>Sự kiện &amp; ngày nhắc</td><td>Hiển thị lịch và gửi thông báo</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+          <tr><td>Cài đặt thông báo</td><td>Quản lý tuỳ chọn nhắc nhở</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Quyền truy cập hệ thống</h2>
+    <p>Ứng dụng chỉ yêu cầu một quyền duy nhất:</p>
+    <ul>
+      <li><strong>Thông báo (Notifications):</strong> Để gửi nhắc nhở về các sự kiện bạn đã tạo. Bạn có thể từ chối hoặc tắt bất kỳ lúc nào trong Settings.</li>
+    </ul>
+    <p>App không yêu cầu: vị trí, danh bạ, camera, microphone, hay bất kỳ quyền nào khác.</p>
+  </section>
+
+  <section>
+    <h2>4. Dịch vụ bên thứ ba</h2>
+    <p>Lịch Nhà <strong>không tích hợp</strong> bất kỳ dịch vụ bên thứ ba nào (analytics, ads, crash reporting). Ứng dụng hoàn toàn không kết nối mạng.</p>
+  </section>
+
+  <section>
+    <h2>5. Trẻ em</h2>
+    <p>Ứng dụng không nhắm đến trẻ em dưới 4 tuổi và không thu thập thông tin từ bất kỳ độ tuổi nào.</p>
+  </section>
+
+  <section>
+    <h2>6. Thay đổi chính sách</h2>
+    <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật ngày trên. Các thay đổi quan trọng sẽ được thông báo qua cập nhật ứng dụng.</p>
+  </section>
+
+  <hr>
+
+  <div class="contact">
+    <h2>Liên hệ</h2>
+    <p>Nếu bạn có câu hỏi, vui lòng liên hệ:<br>
+    <strong>Email:</strong> <a href="mailto:hoangthaihoa2122@gmail.com">hoangthaihoa2122@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <p style="margin-top:32px;">© 2026 Lịch Nhà &nbsp;·&nbsp; <a href="../">Tất cả ứng dụng</a></p>
+  </footer>
+</div>
+</body>
+</html>
