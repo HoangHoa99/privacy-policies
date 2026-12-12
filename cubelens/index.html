@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<title>Chính sách bảo mật – CubeLens</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#faf8f4; --bg2:#f2ede4; --ink:#2c2416; --muted:#7a6e5e;
+    --gold:#c4933c; --border:#e0d8cc; --radius:12px; --max:680px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1a1710; --bg2:#231f16; --ink:#f0ebe0; --muted:#9e9080; --gold:#d4a84b; --border:#3a3328; color-scheme:dark; }
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px; line-height:1.7;
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+  }
+  .wrapper { max-width:var(--max); margin:0 auto; padding-block:60px 80px; }
+  .header { margin-bottom:48px; }
+  .app-badge {
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:999px; padding:8px 16px 8px 10px; margin-bottom:24px;
+  }
+  .app-icon { width:32px; height:32px; border-radius:8px; flex-shrink:0; }
+  .app-name { font-size:13px; font-weight:600; color:var(--ink); }
+  .app-platform { font-size:11px; color:var(--muted); margin-top:1px; }
+  .lang { font-size:13px; margin-bottom:16px; }
+  .lang a { color:var(--gold); text-decoration:none; }
+  h1 { font-size:28px; font-weight:800; letter-spacing:-0.5px; margin-bottom:10px; }
+  .subtitle { color:var(--muted); font-size:14px; }
+  .highlight {
+    background:var(--bg2); border:1px solid var(--border); border-left:3px solid var(--gold);
+    border-radius:var(--radius); padding:16px 20px; margin-bottom:40px;
+    font-size:14px; color:var(--muted);
+  }
+  .highlight strong { color:var(--ink); }
+  section { margin-bottom:36px; }
+  h2 { font-size:15px; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+  p { font-size:15px; color:var(--ink); margin-bottom:10px; }
+  p:last-child { margin-bottom:0; }
+  ul { padding-left:20px; margin-bottom:10px; }
+  ul li { font-size:15px; color:var(--ink); margin-bottom:6px; }
+  a { color:var(--gold); }
+  .api-table { width:100%; border-collapse:collapse; font-size:14px; }
+  .api-table th {
+    text-align:left; font-size:11px; font-weight:700; letter-spacing:0.8px;
+    text-transform:uppercase; color:var(--muted); padding:8px 12px;
+    background:var(--bg2); border-bottom:1px solid var(--border);
+  }
+  .api-table td { padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  .api-table tr:last-child td { border-bottom:none; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .tag-local { background:#d4f4dd; color:#1a6630; }
+  @media (prefers-color-scheme:dark) { .tag-local { background:#1a3322; color:#5dd888; } }
+  hr { border:none; border-top:1px solid var(--border); margin:56px 0; }
+  .contact { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
+  .contact h2 { margin-bottom:8px; }
+  .contact a { text-decoration:none; }
+  .contact a:hover { text-decoration:underline; }
+  footer { margin-top:48px; font-size:13px; color:var(--muted); }
+  footer a { text-decoration:none; }
+</style>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <div class="app-badge">
+      <img class="app-icon" src="icon.png" alt="">
+      <div>
+        <div class="app-name">CubeLens</div>
+        <div class="app-platform">iOS App</div>
+      </div>
+    </div>
+    <p class="lang">Tiếng Việt &nbsp;·&nbsp; <a href="#en">English</a></p>
+    <h1>Chính sách bảo mật</h1>
+    <p class="subtitle">Có hiệu lực từ 12/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 12/12/2026</p>
+  </div>
+
+  <div class="highlight">
+    <strong>Tóm tắt:</strong> CubeLens không yêu cầu tài khoản và không bán dữ liệu của bạn. Dữ liệu luyện tập nằm trên thiết bị và trong iCloud của chính bạn, chúng tôi không đọc được. Camera được xử lý ngay trên máy, ảnh không được lưu hay gửi đi. Bản miễn phí có quảng cáo, mặc định không cá nhân hoá.
+  </div>
+
+  <section>
+    <h2>1. Dữ liệu lưu trên thiết bị</h2>
+    <p>Những dữ liệu sau do bạn tạo ra khi dùng app và được lưu <strong>trên thiết bị của bạn</strong>:</p>
+    <div style="overflow-x:auto; margin-top:12px;">
+      <table class="api-table">
+        <thead><tr><th>Dữ liệu</th><th>Mục đích</th><th>Lưu trữ</th></tr></thead>
+        <tbody>
+          <tr><td>Phiên và lượt giải (thời gian, scramble, +2/DNF, ghi chú, ngày giờ)</td><td>Bấm giờ và thống kê</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
+          <tr><td>Tiến độ luyện OLL/PLL</td><td>Chế độ luyện tập</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
+          <tr><td>Hồ sơ màu cube (số đo màu sticker)</td><td>Giúp scan nhận màu chính xác hơn</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
+          <tr><td>Lịch sử scan (kết quả nhận diện dạng chữ, không có ảnh)</td><td>Xem lại các lần scan</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
+          <tr><td>Cài đặt app</td><td>Ghi nhớ tuỳ chọn của bạn</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Camera</h2>
+    <p>App chỉ xin quyền camera khi bạn mở màn hình Scan. Khung hình được xử lý trong bộ nhớ để đọc màu các sticker tầng cuối. <strong>Không có ảnh hay video nào được lưu lại hoặc gửi ra khỏi thiết bị.</strong> Bạn có thể thu hồi quyền camera bất kỳ lúc nào trong Cài đặt iOS; các tính năng khác vẫn dùng bình thường.</p>
+  </section>
+
+  <section>
+    <h2>3. Đồng bộ iCloud</h2>
+    <p>Nếu bạn đã đăng nhập iCloud, dữ liệu ở mục 1 được đồng bộ giữa các thiết bị Apple của bạn qua <strong>cơ sở dữ liệu riêng tư (private database) của iCloud</strong>. Chỉ tài khoản Apple của bạn truy cập được dữ liệu này; chúng tôi không có quyền đọc. Nếu bạn không dùng iCloud, mọi thứ chỉ nằm trên máy. Bạn có thể tắt đồng bộ trong Cài đặt của app. Dữ liệu iCloud tuân theo <a href="https://www.apple.com/legal/privacy/">chính sách bảo mật của Apple</a>.</p>
+  </section>
+
+  <section>
+    <h2>4. Quảng cáo (Google AdMob)</h2>
+    <p>Bản miễn phí hiển thị quảng cáo qua Google AdMob. Quảng cáo không bao giờ xuất hiện khi bạn đang bấm giờ, đang giải hay đang dùng camera.</p>
+    <ul>
+      <li>Ở những nơi pháp luật yêu cầu (ví dụ EU/Vương quốc Anh), app hỏi sự đồng ý của bạn trước khi hiển thị quảng cáo.</li>
+      <li>Mặc định quảng cáo <strong>không cá nhân hoá</strong>. Quảng cáo cá nhân hoá chỉ được dùng nếu bạn đồng ý, kể cả qua hộp thoại cho phép theo dõi của iOS.</li>
+      <li>Để phân phối quảng cáo, đo lường và chống gian lận, Google có thể thu thập dữ liệu thiết bị như địa chỉ IP, loại thiết bị, phiên bản hệ điều hành và tương tác với quảng cáo.</li>
+      <li>Bạn có thể thay đổi lựa chọn bất kỳ lúc nào trong Cài đặt của app. Gói VIP loại bỏ hoàn toàn quảng cáo.</li>
+    </ul>
+    <p>Xem thêm: <a href="https://policies.google.com/privacy">Chính sách bảo mật của Google</a> và <a href="https://policies.google.com/technologies/partner-sites">cách Google sử dụng dữ liệu từ ứng dụng đối tác</a>.</p>
+  </section>
+
+  <section>
+    <h2>5. Báo cáo lỗi (Sentry)</h2>
+    <p>Khi app gặp lỗi hoặc bị crash, app gửi một báo cáo kỹ thuật qua Sentry để chúng tôi sửa lỗi. Báo cáo gồm thông tin lỗi, đời máy, phiên bản iOS và phiên bản app. Báo cáo <strong>không</strong> chứa tên, email, dữ liệu luyện tập hay hình ảnh camera. Xem <a href="https://sentry.io/privacy/">chính sách bảo mật của Sentry</a>.</p>
+  </section>
+
+  <section>
+    <h2>6. Mua gói VIP</h2>
+    <p>Việc mua gói được Apple xử lý qua App Store. Chúng tôi không nhận và không lưu bất kỳ thông tin thanh toán nào; app chỉ hỏi Apple xem gói của bạn còn hiệu lực hay không.</p>
+  </section>
+
+  <section>
+    <h2>7. Quyền của bạn</h2>
+    <ul>
+      <li><strong>Xuất dữ liệu:</strong> Cài đặt → Xuất dữ liệu (file JSON). File chỉ được gửi tới nơi bạn chọn.</li>
+      <li><strong>Xoá dữ liệu:</strong> Cài đặt → Xoá toàn bộ dữ liệu, xoá trên thiết bị và trong iCloud. Gỡ app cũng xoá dữ liệu trên máy.</li>
+      <li><strong>Quyền camera và lựa chọn quảng cáo:</strong> thay đổi được bất kỳ lúc nào như mô tả ở trên.</li>
+    </ul>
+    <p>Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu cá nhân của bạn với bên nào ngoài các dịch vụ nêu trong chính sách này.</p>
+  </section>
+
+  <section>
+    <h2>8. Trẻ em</h2>
+    <p>CubeLens không nhắm đến trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Quảng cáo được cấu hình chỉ hiển thị nội dung phù hợp lứa tuổi.</p>
+  </section>
+
+  <section>
+    <h2>9. Thay đổi chính sách</h2>
+    <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật ngày ở đầu trang. Các thay đổi quan trọng sẽ được thông báo qua bản cập nhật ứng dụng.</p>
+  </section>
+
+  <div class="contact">
+    <h2>Liên hệ</h2>
+    <p>Nếu bạn có câu hỏi, vui lòng liên hệ:<br>
+    <strong>Email:</strong> <a href="mailto:hoangthaihoa2122@gmail.com">hoangthaihoa2122@gmail.com</a></p>
+  </div>
+
+  <hr id="en">
+
+  <div class="header" lang="en">
+    <p class="lang"><a href="#">Tiếng Việt</a> &nbsp;·&nbsp; English</p>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Effective 12 December 2026 &nbsp;·&nbsp; Last updated 12 December 2026</p>
+  </div>
+
+  <div lang="en">
+    <div class="highlight">
+      <strong>Summary:</strong> CubeLens requires no account and never sells your data. Your practice data stays on your device and in your own iCloud, which we cannot read. The camera is processed on-device; no photos are stored or sent. The free version shows ads, non-personalized by default.
+    </div>
+
+    <section>
+      <h2>1. Data stored on your device</h2>
+      <p>The app stores data you create while using it: sessions and solves (time, scramble, +2/DNF, notes, date), OLL/PLL training progress, your cube color profile (sticker color measurements used to improve scanning), scan history (recognition results as text, no images), and app settings. Settings stay on your device; everything else is also synced via iCloud as described below.</p>
+    </section>
+
+    <section>
+      <h2>2. Camera</h2>
+      <p>Camera permission is requested only when you open the Scan screen. Frames are processed in memory to read the last-layer sticker colors. <strong>No photo or video is saved or sent off your device.</strong> You can revoke camera access in iOS Settings at any time; other features keep working.</p>
+    </section>
+
+    <section>
+      <h2>3. iCloud sync</h2>
+      <p>If you are signed in to iCloud, the data in section 1 syncs across your Apple devices through your <strong>private iCloud database</strong>. Only your Apple Account can access it; we cannot read it. Without iCloud, everything stays on your device. You can turn sync off in the app's Settings. iCloud data is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>4. Advertising (Google AdMob)</h2>
+      <p>The free version shows ads through Google AdMob. Ads never appear while you are timing, solving or using the camera.</p>
+      <ul>
+        <li>Where required by law (for example the EU/UK), the app asks for your consent before showing ads.</li>
+        <li>Ads are <strong>non-personalized by default</strong>. Personalized ads are used only if you consent, including through the iOS tracking permission prompt.</li>
+        <li>To serve and measure ads and prevent fraud, Google may collect device data such as IP address, device type, OS version and ad interactions.</li>
+        <li>You can change your choice at any time in the app's Settings. VIP removes ads entirely.</li>
+      </ul>
+      <p>See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
+    </section>
+
+    <section>
+      <h2>5. Crash reporting (Sentry)</h2>
+      <p>When the app hits an error or crashes, it sends a technical report through Sentry so we can fix it. Reports include error details, device model, iOS version and app version. They do <strong>not</strong> contain your name, email, practice data or camera images. See <a href="https://sentry.io/privacy/">Sentry's Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>6. VIP purchases</h2>
+      <p>Purchases are handled by Apple through the App Store. We never receive or store payment information; the app only asks Apple whether your subscription is active.</p>
+    </section>
+
+    <section>
+      <h2>7. Your choices</h2>
+      <ul>
+        <li><strong>Export:</strong> Settings → Export data (JSON file), sent only where you choose.</li>
+        <li><strong>Delete:</strong> Settings → Delete all data removes it from your device and iCloud. Deleting the app also removes on-device data.</li>
+        <li><strong>Camera and ad choices:</strong> can be changed at any time as described above.</li>
+      </ul>
+      <p>We do not sell, rent or share your personal data with anyone other than the services listed in this policy.</p>
+    </section>
+
+    <section>
+      <h2>8. Children</h2>
+      <p>CubeLens is not directed to children under 13, and we do not knowingly collect personal information from children. Ads are configured to show age-appropriate content only.</p>
+    </section>
+
+    <section>
+      <h2>9. Changes</h2>
+      <p>If this policy changes, we will update the date at the top of this page. Significant changes will be announced in an app update.</p>
+    </section>
+
+    <div class="contact">
+      <h2>Contact</h2>
+      <p>Questions? Contact us at:<br>
+      <strong>Email:</strong> <a href="mailto:hoangthaihoa2122@gmail.com">hoangthaihoa2122@gmail.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p style="margin-top:32px;">© 2026 CubeLens &nbsp;·&nbsp; <a href="../">Tất cả ứng dụng / All apps</a></p>
+  </footer>
+</div>
+</body>
+</html>
