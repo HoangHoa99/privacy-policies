@@ -77,11 +77,11 @@
     </div>
     <p class="lang">Tiếng Việt &nbsp;·&nbsp; <a href="#en">English</a></p>
     <h1>Chính sách bảo mật</h1>
-    <p class="subtitle">Có hiệu lực từ 12/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 12/12/2026</p>
+    <p class="subtitle">Có hiệu lực từ 12/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 15/12/2026</p>
   </div>
 
   <div class="highlight">
-    <strong>Tóm tắt:</strong> CubeLens không yêu cầu tài khoản và không bán dữ liệu của bạn. Dữ liệu luyện tập nằm trên thiết bị và trong iCloud của chính bạn, chúng tôi không đọc được. Camera được xử lý ngay trên máy, ảnh không được lưu hay gửi đi. Bản miễn phí có quảng cáo, mặc định không cá nhân hoá.
+    <strong>Tóm tắt:</strong> CubeLens không yêu cầu tài khoản và không bán dữ liệu của bạn. Dữ liệu luyện tập nằm trên thiết bị và trong iCloud của chính bạn, chúng tôi không đọc được. Camera được xử lý ngay trên máy, ảnh không được lưu hay gửi đi. Bản miễn phí có quảng cáo, luôn không cá nhân hoá. Mục Khám phá chỉ tải về một file công khai, không gửi dữ liệu của bạn.
   </div>
 
   <section>
@@ -96,6 +96,7 @@
           <tr><td>Hồ sơ màu cube (số đo màu sticker)</td><td>Giúp scan nhận màu chính xác hơn</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
           <tr><td>Lịch sử scan (kết quả nhận diện dạng chữ, không có ảnh)</td><td>Xem lại các lần scan</td><td><span class="tag tag-local">Thiết bị + iCloud</span></td></tr>
           <tr><td>Cài đặt app</td><td>Ghi nhớ tuỳ chọn của bạn</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+          <tr><td>Bản sao nội dung Khám phá (kỷ lục thế giới, cube mới)</td><td>Hiển thị khi không có mạng</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -113,28 +114,35 @@
 
   <section>
     <h2>4. Quảng cáo (Google AdMob)</h2>
-    <p>Bản miễn phí hiển thị quảng cáo qua Google AdMob. Quảng cáo không bao giờ xuất hiện khi bạn đang bấm giờ, đang giải hay đang dùng camera.</p>
+    <p>Bản miễn phí hiển thị quảng cáo qua Google AdMob (Google Mobile Ads SDK và User Messaging Platform): một banner nhỏ ở cuối tab Khám phá và danh sách lượt giải, và đôi khi một quảng cáo toàn màn hình khi bạn đóng màn kết quả scan (tối đa 1 lần mỗi 5 phút, không có trong 3 phút đầu sau khi mở app). Quảng cáo không bao giờ xuất hiện khi bạn đang bấm giờ, đang giải, đang luyện hay đang dùng camera.</p>
     <ul>
-      <li>Ở những nơi pháp luật yêu cầu (ví dụ EU/Vương quốc Anh), app hỏi sự đồng ý của bạn trước khi hiển thị quảng cáo.</li>
-      <li>Mặc định quảng cáo <strong>không cá nhân hoá</strong>. Quảng cáo cá nhân hoá chỉ được dùng nếu bạn đồng ý, kể cả qua hộp thoại cho phép theo dõi của iOS.</li>
-      <li>Để phân phối quảng cáo, đo lường và chống gian lận, Google có thể thu thập dữ liệu thiết bị như địa chỉ IP, loại thiết bị, phiên bản hệ điều hành và tương tác với quảng cáo.</li>
-      <li>Bạn có thể thay đổi lựa chọn bất kỳ lúc nào trong Cài đặt của app. Gói VIP loại bỏ hoàn toàn quảng cáo.</li>
+      <li><strong>Luôn không cá nhân hoá:</strong> app chỉ yêu cầu quảng cáo không cá nhân hoá và không xin quyền theo dõi (App Tracking Transparency), nên Google không nhận mã quảng cáo (IDFA) của thiết bị.</li>
+      <li><strong>Phù hợp mọi lứa tuổi:</strong> quảng cáo được giới hạn ở mức nội dung G.</li>
+      <li><strong>Đồng ý:</strong> ở những nơi luật yêu cầu (EU/EEA, Vương quốc Anh, Thuỵ Sĩ), Google hỏi bạn trước khi hiển thị quảng cáo, vào lần đầu bạn mở màn hình có quảng cáo. Bạn có thể đổi lựa chọn trong Cài đặt → Tùy chọn quảng cáo.</li>
+      <li>Để hiển thị, đo lường quảng cáo và chống gian lận, Google có thể nhận địa chỉ IP (suy ra vị trí gần đúng), thông tin thiết bị và app (dòng máy, phiên bản iOS, ngôn ngữ), tương tác với quảng cáo, và dữ liệu chẩn đoán/crash của SDK quảng cáo. Dữ liệu luyện tập và kết quả scan của bạn không bao giờ được gửi cho Google.</li>
+      <li><strong>VIP:</strong> khi bạn có VIP, app không khởi động SDK quảng cáo nên không gửi dữ liệu nào cho Google.</li>
     </ul>
     <p>Xem thêm: <a href="https://policies.google.com/privacy">Chính sách bảo mật của Google</a> và <a href="https://policies.google.com/technologies/partner-sites">cách Google sử dụng dữ liệu từ ứng dụng đối tác</a>.</p>
   </section>
 
   <section>
-    <h2>5. Báo cáo lỗi (Sentry)</h2>
+    <h2>5. Nội dung Khám phá</h2>
+    <p>Tab Khám phá hiển thị kỷ lục thế giới và cube mới. App tải nội dung này dưới dạng một file công khai từ GitHub Pages (<code>hoanghoa99.github.io</code>), tối đa một lần mỗi ngày. Yêu cầu tải không kèm dữ liệu, cookie hay mã định danh nào của bạn; như mọi trang web, GitHub nhận địa chỉ IP của bạn (xem <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">chính sách bảo mật của GitHub</a>). Số liệu kỷ lục dựa trên kết quả thi đấu do World Cube Association sở hữu và công bố.</p>
+    <p>Một số mục có liên kết tới cửa hàng. Liên kết được mở trong trình duyệt; đó có thể là liên kết tiếp thị liên kết (affiliate), nghĩa là cửa hàng biết bạn đến từ CubeLens và chúng tôi có thể nhận hoa hồng nếu bạn mua. Cửa hàng xử lý dữ liệu theo chính sách của họ.</p>
+  </section>
+
+  <section>
+    <h2>6. Báo cáo lỗi (Sentry)</h2>
     <p>Khi app gặp lỗi hoặc bị crash, app gửi một báo cáo kỹ thuật qua Sentry để chúng tôi sửa lỗi. Báo cáo gồm thông tin lỗi, đời máy, phiên bản iOS và phiên bản app. Báo cáo <strong>không</strong> chứa tên, email, dữ liệu luyện tập hay hình ảnh camera. Xem <a href="https://sentry.io/privacy/">chính sách bảo mật của Sentry</a>.</p>
   </section>
 
   <section>
-    <h2>6. Mua gói VIP</h2>
-    <p>Việc mua gói được Apple xử lý qua App Store. Chúng tôi không nhận và không lưu bất kỳ thông tin thanh toán nào; app chỉ hỏi Apple xem gói của bạn còn hiệu lực hay không.</p>
+    <h2>7. Mua VIP</h2>
+    <p>VIP là giao dịch mua một lần, do Apple xử lý qua App Store. Chúng tôi không nhận và không lưu bất kỳ thông tin thanh toán nào; app chỉ hỏi Apple xem bạn đã mua VIP hay chưa.</p>
   </section>
 
   <section>
-    <h2>7. Quyền của bạn</h2>
+    <h2>8. Quyền của bạn</h2>
     <ul>
       <li><strong>Xuất dữ liệu:</strong> Cài đặt → Xuất dữ liệu (file JSON). File chỉ được gửi tới nơi bạn chọn.</li>
       <li><strong>Xoá dữ liệu:</strong> Cài đặt → Xoá toàn bộ dữ liệu, xoá trên thiết bị và trong iCloud. Gỡ app cũng xoá dữ liệu trên máy.</li>
@@ -144,12 +152,12 @@
   </section>
 
   <section>
-    <h2>8. Trẻ em</h2>
+    <h2>9. Trẻ em</h2>
     <p>CubeLens không nhắm đến trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Quảng cáo được cấu hình chỉ hiển thị nội dung phù hợp lứa tuổi.</p>
   </section>
 
   <section>
-    <h2>9. Thay đổi chính sách</h2>
+    <h2>10. Thay đổi chính sách</h2>
     <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật ngày ở đầu trang. Các thay đổi quan trọng sẽ được thông báo qua bản cập nhật ứng dụng.</p>
   </section>
 
@@ -164,17 +172,17 @@
   <div class="header" lang="en">
     <p class="lang"><a href="#">Tiếng Việt</a> &nbsp;·&nbsp; English</p>
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Effective 12 December 2026 &nbsp;·&nbsp; Last updated 12 December 2026</p>
+    <p class="subtitle">Effective 12 December 2026 &nbsp;·&nbsp; Last updated 15 December 2026</p>
   </div>
 
   <div lang="en">
     <div class="highlight">
-      <strong>Summary:</strong> CubeLens requires no account and never sells your data. Your practice data stays on your device and in your own iCloud, which we cannot read. The camera is processed on-device; no photos are stored or sent. The free version shows ads, non-personalized by default.
+      <strong>Summary:</strong> CubeLens requires no account and never sells your data. Your practice data stays on your device and in your own iCloud, which we cannot read. The camera is processed on-device; no photos are stored or sent. The free version shows ads, always non-personalized. The Explore tab only downloads a public file and sends none of your data.
     </div>
 
     <section>
       <h2>1. Data stored on your device</h2>
-      <p>The app stores data you create while using it: sessions and solves (time, scramble, +2/DNF, notes, date), OLL/PLL training progress, your cube color profile (sticker color measurements used to improve scanning), scan history (recognition results as text, no images), and app settings. Settings stay on your device; everything else is also synced via iCloud as described below.</p>
+      <p>The app stores data you create while using it: sessions and solves (time, scramble, +2/DNF, notes, date), OLL/PLL training progress, your cube color profile (sticker color measurements used to improve scanning), scan history (recognition results as text, no images), app settings, and a cached copy of the Explore content (world records, new cubes). Settings and the Explore copy stay on your device; everything else is also synced via iCloud as described below.</p>
     </section>
 
     <section>
@@ -189,28 +197,35 @@
 
     <section>
       <h2>4. Advertising (Google AdMob)</h2>
-      <p>The free version shows ads through Google AdMob. Ads never appear while you are timing, solving or using the camera.</p>
+      <p>The free version shows ads through Google AdMob (Google Mobile Ads SDK and User Messaging Platform): a small banner at the bottom of the Explore tab and the solve list, and sometimes a full-screen ad when you close a scan result (at most once every 5 minutes, never in the first 3 minutes after opening the app). Ads never appear while you are timing, solving, training or using the camera.</p>
       <ul>
-        <li>Where required by law (for example the EU/UK), the app asks for your consent before showing ads.</li>
-        <li>Ads are <strong>non-personalized by default</strong>. Personalized ads are used only if you consent, including through the iOS tracking permission prompt.</li>
-        <li>To serve and measure ads and prevent fraud, Google may collect device data such as IP address, device type, OS version and ad interactions.</li>
-        <li>You can change your choice at any time in the app's Settings. VIP removes ads entirely.</li>
+        <li><strong>Always non-personalized:</strong> the app only requests non-personalized ads and never asks for tracking permission (App Tracking Transparency), so Google does not receive your device's advertising identifier (IDFA).</li>
+        <li><strong>Suitable for all ages:</strong> ads are limited to G-rated content.</li>
+        <li><strong>Consent:</strong> where required by law (EU/EEA, UK, Switzerland), Google asks you before any ad is shown, the first time you open a screen with ads. You can change your choice in Settings → Ad privacy choices.</li>
+        <li>To serve and measure ads and prevent fraud, Google may receive your IP address (used to infer approximate location), device and app information (model, iOS version, language), ad interactions, and diagnostic/crash data from the ads SDK. Your practice data and scan results are never sent to Google.</li>
+        <li><strong>VIP:</strong> with VIP the app does not start the ads SDK, so nothing is sent to Google.</li>
       </ul>
       <p>See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</p>
     </section>
 
     <section>
-      <h2>5. Crash reporting (Sentry)</h2>
+      <h2>5. Explore content</h2>
+      <p>The Explore tab shows world records and new cubes. The app downloads this content as a public file from GitHub Pages (<code>hoanghoa99.github.io</code>), at most once a day. The request carries none of your data, cookies or identifiers; like any website, GitHub sees your IP address (see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>). Record data is based on competition results owned and published by the World Cube Association.</p>
+      <p>Some items link to a store. Links open in your browser and may be affiliate links, meaning the store knows you came from CubeLens and we may earn a commission if you buy. The store handles your data under its own policy.</p>
+    </section>
+
+    <section>
+      <h2>6. Crash reporting (Sentry)</h2>
       <p>When the app hits an error or crashes, it sends a technical report through Sentry so we can fix it. Reports include error details, device model, iOS version and app version. They do <strong>not</strong> contain your name, email, practice data or camera images. See <a href="https://sentry.io/privacy/">Sentry's Privacy Policy</a>.</p>
     </section>
 
     <section>
-      <h2>6. VIP purchases</h2>
-      <p>Purchases are handled by Apple through the App Store. We never receive or store payment information; the app only asks Apple whether your subscription is active.</p>
+      <h2>7. VIP purchase</h2>
+      <p>VIP is a one-time purchase handled by Apple through the App Store. We never receive or store payment information; the app only asks Apple whether you own VIP.</p>
     </section>
 
     <section>
-      <h2>7. Your choices</h2>
+      <h2>8. Your choices</h2>
       <ul>
         <li><strong>Export:</strong> Settings → Export data (JSON file), sent only where you choose.</li>
         <li><strong>Delete:</strong> Settings → Delete all data removes it from your device and iCloud. Deleting the app also removes on-device data.</li>
@@ -220,12 +235,12 @@
     </section>
 
     <section>
-      <h2>8. Children</h2>
+      <h2>9. Children</h2>
       <p>CubeLens is not directed to children under 13, and we do not knowingly collect personal information from children. Ads are configured to show age-appropriate content only.</p>
     </section>
 
     <section>
-      <h2>9. Changes</h2>
+      <h2>10. Changes</h2>
       <p>If this policy changes, we will update the date at the top of this page. Significant changes will be announced in an app update.</p>
     </section>
 
