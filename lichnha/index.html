@@ -56,7 +56,9 @@
   .api-table tr:last-child td { border-bottom:none; }
   .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap; }
   .tag-local { background:#d4f4dd; color:#1a6630; }
-  @media (prefers-color-scheme:dark) { .tag-local { background:#1a3322; color:#5dd888; } }
+  .tag-third { background:#f6e7c8; color:#7a5310; }
+  @media (prefers-color-scheme:dark) { .tag-local { background:#1a3322; color:#5dd888; } .tag-third { background:#3a2e14; color:#e5bb63; } }
+  a { color:var(--gold); }
   hr { border:none; border-top:1px solid var(--border); margin:40px 0; }
   .contact { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
   .contact h2 { margin-bottom:8px; }
@@ -76,22 +78,23 @@
       </div>
     </div>
     <h1>Chính sách bảo mật</h1>
-    <p class="subtitle">Có hiệu lực từ 04/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 04/12/2026</p>
+    <p class="subtitle">Có hiệu lực từ 04/12/2026 &nbsp;·&nbsp; Cập nhật lần cuối: 15/12/2026</p>
   </div>
 
   <div class="highlight">
-    <strong>Tóm tắt:</strong> Lịch Nhà không thu thập, không lưu trữ trên server, và không chia sẻ bất kỳ dữ liệu cá nhân nào. Mọi dữ liệu chỉ tồn tại trên thiết bị của bạn.
+    <strong>Tóm tắt:</strong> Lịch Nhà không có server và không có tài khoản. Sự kiện, tên và ghi chú của bạn chỉ nằm trên thiết bị. Bản miễn phí hiển thị một ít quảng cáo <strong>không cá nhân hoá</strong> của Google AdMob; để hiện quảng cáo, Google nhận một số dữ liệu kỹ thuật (xem mục 4). Bạn có thể mua một lần để tắt quảng cáo, khi đó app không gửi gì cho Google nữa.
   </div>
 
   <section>
     <h2>1. Thông tin chúng tôi không thu thập</h2>
-    <p>Lịch Nhà hoạt động <strong>hoàn toàn offline</strong>, không có server backend. Chúng tôi <strong>không thu thập</strong> bất kỳ thông tin nào về bạn, bao gồm:</p>
+    <p>Lịch Nhà không có server backend. Nhà phát triển <strong>không nhận</strong> bất kỳ thông tin nào về bạn, bao gồm:</p>
     <ul>
       <li>Tên, email, số điện thoại hay bất kỳ thông tin định danh nào</li>
       <li>Dữ liệu sự kiện, lịch nhắc hay ghi chú bạn tạo trong app</li>
-      <li>Dữ liệu vị trí, thiết bị hay hành vi sử dụng</li>
+      <li>Dữ liệu vị trí hay hành vi sử dụng</li>
       <li>Dữ liệu phân tích hay crash reports</li>
     </ul>
+    <p>Dữ liệu duy nhất rời khỏi thiết bị là dữ liệu kỹ thuật mà Google cần để hiển thị quảng cáo (mục 4). Nội dung sự kiện, tên người và ghi chú của bạn không bao giờ được gửi cho Google.</p>
   </section>
 
   <section>
@@ -105,6 +108,7 @@
           <tr><td>Vùng miền</td><td>Tuỳ chỉnh tên sự kiện theo vùng</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
           <tr><td>Sự kiện &amp; ngày nhắc</td><td>Hiển thị lịch và gửi thông báo</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
           <tr><td>Cài đặt thông báo</td><td>Quản lý tuỳ chọn nhắc nhở</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
+          <tr><td>Đã mua gói tắt quảng cáo hay chưa</td><td>Ẩn quảng cáo ngay khi mở app</td><td><span class="tag tag-local">Trên thiết bị</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -116,17 +120,37 @@
     <ul>
       <li><strong>Thông báo (Notifications):</strong> Để gửi nhắc nhở về các sự kiện bạn đã tạo. Bạn có thể từ chối hoặc tắt bất kỳ lúc nào trong Settings.</li>
     </ul>
-    <p>App không yêu cầu: vị trí, danh bạ, camera, microphone, hay bất kỳ quyền nào khác.</p>
+    <p>App không yêu cầu: vị trí, danh bạ, camera, microphone, quyền theo dõi (App Tracking Transparency), hay bất kỳ quyền nào khác.</p>
   </section>
 
   <section>
-    <h2>4. Dịch vụ bên thứ ba</h2>
-    <p>Lịch Nhà <strong>không tích hợp</strong> bất kỳ dịch vụ bên thứ ba nào (analytics, ads, crash reporting). Ứng dụng hoàn toàn không kết nối mạng.</p>
+    <h2>4. Quảng cáo và dịch vụ bên thứ ba</h2>
+    <p>Bản miễn phí dùng <strong>Google AdMob</strong> (Google Mobile Ads SDK) để hiển thị một thẻ quảng cáo ở cuối danh sách sự kiện sắp tới và một banner nhỏ ở cuối phần chi tiết ngày. Không có quảng cáo trong văn khấn, widget hay thông báo, và không có quảng cáo toàn màn hình.</p>
+    <ul>
+      <li><strong>Không cá nhân hoá:</strong> app chỉ yêu cầu quảng cáo không cá nhân hoá và không xin quyền theo dõi, nên Google không nhận mã quảng cáo (IDFA) của thiết bị.</li>
+      <li><strong>Phù hợp mọi lứa tuổi:</strong> quảng cáo được giới hạn ở mức nội dung G.</li>
+      <li><strong>Đồng ý:</strong> ở những nơi luật yêu cầu (EU/EEA, Vương quốc Anh, Thuỵ Sĩ), Google sẽ hỏi bạn trước khi hiển thị quảng cáo. Bạn có thể đổi lựa chọn trong Cài đặt → Quảng cáo.</li>
+    </ul>
+    <p>Để hiển thị và đo lường quảng cáo, Google có thể nhận:</p>
+    <div style="overflow-x:auto; margin-top:12px; margin-bottom:12px;">
+      <table class="api-table">
+        <thead><tr><th>Dữ liệu</th><th>Mục đích</th><th>Bên nhận</th></tr></thead>
+        <tbody>
+          <tr><td>Địa chỉ IP (suy ra vị trí gần đúng, cấp thành phố/quốc gia)</td><td>Chọn quảng cáo theo khu vực, chống gian lận</td><td><span class="tag tag-third">Google</span></td></tr>
+          <tr><td>Thông tin thiết bị và app (dòng máy, phiên bản iOS, ngôn ngữ, phiên bản app)</td><td>Hiển thị quảng cáo đúng kích thước, chẩn đoán lỗi</td><td><span class="tag tag-third">Google</span></td></tr>
+          <tr><td>Tương tác với quảng cáo (đã hiển thị, đã chạm)</td><td>Đo lường quảng cáo, chống gian lận</td><td><span class="tag tag-third">Google</span></td></tr>
+          <tr><td>Dữ liệu chẩn đoán, hiệu năng và báo lỗi (crash) của SDK quảng cáo</td><td>Giữ quảng cáo hoạt động ổn định</td><td><span class="tag tag-third">Google</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Google xử lý dữ liệu này theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> và <a href="https://policies.google.com/technologies/partner-sites">cách Google dùng thông tin từ ứng dụng của đối tác</a>.</p>
+    <p><strong>Tắt quảng cáo:</strong> bạn có thể mua một lần gói “Tắt quảng cáo” trong Cài đặt. Sau khi mua, app không khởi động SDK quảng cáo nên không gửi dữ liệu nào cho Google. Việc thanh toán do Apple xử lý; nhà phát triển không nhận thông tin thanh toán của bạn.</p>
+    <p>Ngoài Google AdMob, Lịch Nhà không tích hợp dịch vụ bên thứ ba nào khác (không analytics, không crash reporting).</p>
   </section>
 
   <section>
     <h2>5. Trẻ em</h2>
-    <p>Ứng dụng không nhắm đến trẻ em dưới 4 tuổi và không thu thập thông tin từ bất kỳ độ tuổi nào.</p>
+    <p>Ứng dụng không nhắm đến trẻ em và nhà phát triển không thu thập thông tin từ bất kỳ độ tuổi nào. Quảng cáo trong app được giới hạn ở mức nội dung phù hợp mọi lứa tuổi (G).</p>
   </section>
 
   <section>
