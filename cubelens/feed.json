@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17T11:08:46Z",
+  "resultsAsOf": "2026-12-17T00:30:33Z",
+  "records": [
+    {
+      "event": "333",
+      "eventName": "3x3x3 Cube",
+      "kind": "single",
+      "value": 251,
+      "holder": "Xuanyi Geng (耿暄一)",
+      "countryCode": "CN",
+      "competition": "Guangzhou Grand Open 2026",
+      "date": "2026-10-05"
+    },
+    {
+      "event": "333",
+      "eventName": "3x3x3 Cube",
+      "kind": "average",
+      "value": 351,
+      "holder": "Yiheng Wang (王艺衡)",
+      "countryCode": "CN",
+      "competition": "Hefei Cubing League 3x3 III 2026",
+      "date": "2026-06-17"
+    },
+    {
+      "event": "222",
+      "eventName": "2x2x2 Cube",
+      "kind": "single",
+      "value": 39,
+      "holder": "Ziyu Ye (叶梓渝)",
+      "countryCode": "CN",
+      "competition": "Hefei Open 2025",
+      "date": "2025-10-25"
+    },
+    {
+      "event": "222",
+      "eventName": "2x2x2 Cube",
+      "kind": "average",
+      "value": 86,
+      "holder": "Teodor Zajder",
+      "countryCode": "PL",
+      "competition": "Polish Championship 2026",
+      "date": "2026-11-20"
+    },
+    {
+      "event": "444",
+      "eventName": "4x4x4 Cube",
+      "kind": "single",
+      "value": 1518,
+      "holder": "Tymon Kolasiński",
+      "countryCode": "PL",
+      "competition": "Spanish Championship 2025",
+      "date": "2025-12-06"
+    },
+    {
+      "event": "444",
+      "eventName": "4x4x4 Cube",
+      "kind": "average",
+      "value": 1856,
+      "holder": "Tymon Kolasiński",
+      "countryCode": "PL",
+      "competition": "Seoul Winter 2026",
+      "date": "2026-01-17"
+    },
+    {
+      "event": "555",
+      "eventName": "5x5x5 Cube",
+      "kind": "single",
+      "value": 2949,
+      "holder": "Tymon Kolasiński",
+      "countryCode": "PL",
+      "competition": "All Rounders Katowice I 2026",
+      "date": "2026-05-01"
+    },
+    {
+      "event": "555",
+      "eventName": "5x5x5 Cube",
+      "kind": "average",
+      "value": 3319,
+      "holder": "Timofei Tarasenko",
+      "countryCode": "RU",
+      "competition": "Guangzhou Grand Open 2026",
+      "date": "2026-10-05"
+    },
+    {
+      "event": "666",
+      "eventName": "6x6x6 Cube",
+      "kind": "single",
+      "value": 5661,
+      "holder": "Tymon Kolasiński",
+      "countryCode": "PL",
+      "competition": "Malaysia Cube Championship 2026",
+      "date": "2026-12-04"
+    },
+    {
+      "event": "666",
+      "eventName": "6x6x6 Cube",
+      "kind": "average",
+      "value": 6176,
+      "holder": "Timofei Tarasenko",
+      "countryCode": "RU",
+      "competition": "Beijing Autumn Rivalry 2026",
+      "date": "2026-10-01"
+    },
+    {
+      "event": "777",
+      "eventName": "7x7x7 Cube",
+      "kind": "single",
+      "value": 8747,
+      "holder": "Timofei Tarasenko",
+      "countryCode": "RU",
+      "competition": "Beijing Autumn Rivalry 2026",
+      "date": "2026-10-01"
+    },
+    {
+      "event": "777",
+      "eventName": "7x7x7 Cube",
+      "kind": "average",
+      "value": 9593,
+      "holder": "Timofei Tarasenko",
+      "countryCode": "RU",
+      "competition": "Beijing Autumn Rivalry 2026",
+      "date": "2026-10-01"
+    },
+    {
+      "event": "333bf",
+      "eventName": "3x3x3 Blindfolded",
+      "kind": "single",
+      "value": 1156,
+      "holder": "Tommy Cherry",
+      "countryCode": "US",
+      "competition": "Mid-Atlantic Quiet Championship 2026",
+      "date": "2026-06-27"
+    },
+    {
+      "event": "333bf",
+      "eventName": "3x3x3 Blindfolded",
+      "kind": "average",
+      "value": 1395,
+      "holder": "Charlie Eggins",
+      "countryCode": "AU",
+      "competition": "GAN WCA Oceanic Championship 2026",
+      "date": "2026-12-10"
+    },
+    {
+      "event": "333fm",
+      "eventName": "3x3x3 Fewest Moves",
+      "kind": "single",
+      "value": 16,
+      "holder": "Riccardo Raciti",
+      "countryCode": "SK",
+      "competition": "FMC Italy 2026",
+      "date": "2026-11-21"
+    },
+    {
+      "event": "333fm",
+      "eventName": "3x3x3 Fewest Moves",
+      "kind": "average",
+      "value": 1900,
+      "holder": "Brian Johnson",
+      "countryCode": "US",
+      "competition": "Evanston FMC Spring 2026",
+      "date": "2026-05-02"
+    },
+    {
+      "event": "333oh",
+      "eventName": "3x3x3 One-Handed",
+      "kind": "single",
+      "value": 562,
+      "holder": "Patrick Ponce",
+      "countryCode": "US",
+      "competition": "Mid-Atlantic Speedcubing Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "333oh",
+      "eventName": "3x3x3 One-Handed",
+      "kind": "average",
+      "value": 699,
+      "holder": "Zhen Chen (陈震)",
+      "countryCode": "CN",
+      "competition": "Wuhu Open 2026",
+      "date": "2026-07-25"
+    },
+    {
+      "event": "clock",
+      "eventName": "Clock",
+      "kind": "single",
+      "value": 153,
+      "holder": "Lachlan Gibson",
+      "countryCode": "NZ",
+      "competition": "Hasty Hastings 2025",
+      "date": "2025-09-27"
+    },
+    {
+      "event": "clock",
+      "eventName": "Clock",
+      "kind": "average",
+      "value": 214,
+      "holder": "Lachlan Gibson",
+      "countryCode": "NZ",
+      "competition": "GAN New Zealand Nationals 2026",
+      "date": "2026-07-10"
+    },
+    {
+      "event": "minx",
+      "eventName": "Megaminx",
+      "kind": "single",
+      "value": 2104,
+      "holder": "Ziyu Wu (吴子钰)",
+      "countryCode": "CN",
+      "competition": "Quanzhou Summer 2026",
+      "date": "2026-05-30"
+    },
+    {
+      "event": "minx",
+      "eventName": "Megaminx",
+      "kind": "average",
+      "value": 2340,
+      "holder": "Timofei Tarasenko",
+      "countryCode": "RU",
+      "competition": "Kuala Lumpur Cubing Challenge 2026",
+      "date": "2026-08-22"
+    },
+    {
+      "event": "pyram",
+      "eventName": "Pyraminx",
+      "kind": "single",
+      "value": 70,
+      "holder": "Clem Tucker",
+      "countryCode": "US",
+      "competition": "Dobbs Ferry Decathlon 2026",
+      "date": "2026-11-12"
+    },
+    {
+      "event": "pyram",
+      "eventName": "Pyraminx",
+      "kind": "average",
+      "value": 114,
+      "holder": "Lingkun Jiang (姜凌坤)",
+      "countryCode": "CN",
+      "competition": "Zhengzhou Zest 2025",
+      "date": "2025-12-27"
+    },
+    {
+      "event": "skewb",
+      "eventName": "Skewb",
+      "kind": "single",
+      "value": 73,
+      "holder": "Vojtěch Grohmann",
+      "countryCode": "CZ",
+      "competition": "Głuszyca Open 2026",
+      "date": "2026-03-07"
+    },
+    {
+      "event": "skewb",
+      "eventName": "Skewb",
+      "kind": "average",
+      "value": 137,
+      "holder": "Ignacy Samselski",
+      "countryCode": "PL",
+      "competition": "Cube Factory League Justynów 2025",
+      "date": "2025-06-14"
+    },
+    {
+      "event": "sq1",
+      "eventName": "Square-1",
+      "kind": "single",
+      "value": 285,
+      "holder": "Brian Johnson",
+      "countryCode": "US",
+      "competition": "Evanston Qualifier 2026",
+      "date": "2026-05-17"
+    },
+    {
+      "event": "sq1",
+      "eventName": "Square-1",
+      "kind": "average",
+      "value": 463,
+      "holder": "Sameer Aggarwal",
+      "countryCode": "US",
+      "competition": "Cubing in Southern Oregon 2025",
+      "date": "2025-02-01"
+    },
+    {
+      "event": "444bf",
+      "eventName": "4x4x4 Blindfolded",
+      "kind": "single",
+      "value": 5196,
+      "holder": "Stanley Chapel",
+      "countryCode": "US",
+      "competition": "4BLD in a Madison Hall 2023",
+      "date": "2023-01-28"
+    },
+    {
+      "event": "444bf",
+      "eventName": "4x4x4 Blindfolded",
+      "kind": "average",
+      "value": 5939,
+      "holder": "Stanley Chapel",
+      "countryCode": "US",
+      "competition": "New York Multimate PBQ II 2025",
+      "date": "2025-06-13"
+    },
+    {
+      "event": "555bf",
+      "eventName": "5x5x5 Blindfolded",
+      "kind": "single",
+      "value": 11859,
+      "holder": "Stanley Chapel",
+      "countryCode": "US",
+      "competition": "Multi Mayhem VA 2026",
+      "date": "2026-01-02"
+    },
+    {
+      "event": "555bf",
+      "eventName": "5x5x5 Blindfolded",
+      "kind": "average",
+      "value": 14763,
+      "holder": "Stanley Chapel",
+      "countryCode": "US",
+      "competition": "Michigan Cubing Club Epsilon 2019",
+      "date": "2019-12-15"
+    },
+    {
+      "event": "333mbf",
+      "eventName": "3x3x3 Multi-Blind",
+      "kind": "single",
+      "value": 380350302,
+      "holder": "Graham Siggins",
+      "countryCode": "US",
+      "competition": "Please Be Quiet Reno 2025",
+      "date": "2025-10-18"
+    }
+  ],
+  "newCubes": []
+}
