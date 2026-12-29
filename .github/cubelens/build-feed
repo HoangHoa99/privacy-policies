@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Build Feed/feed.json for the Explore tab.
+
+World records and Vietnamese national records come from the WCA: current values from the public API, holders from the
+daily results export (only the events, ranks and persons tables are read, via HTTP range
+requests, not the whole ~400 MB zip), competition and date from the API. The WCA allows re-publishing
+this data only with a notice naming the WCA, its results page and the export date, so the
+export date is written as `resultsAsOf` and the app shows the notice.
+
+Cubes used, shop links and new cubes are not in feed.json: they live in links.json, which the
+developer edits by hand on github.com next to the published feed.json, and the app merges the
+two. This script only copies the live links.json into Feed/links.json, so the copy built into
+the app matches the site. No website is scraped. Python standard library only.
+
+Usage: scripts/build-feed [--out Feed/feed.json] [--links-out Feed/links.json]
+"""
+import argparse, csv, datetime, functools, io, json, sys, time, urllib.error, urllib.request, zipfile
+
+API = "https://www.worldcubeassociation.org/api/v0"
+LINKS_URL = "https://hoanghoa99.github.io/privacy-policies/cubelens/links.json"
+LINKS_VERSION = 1
+USER_AGENT = "CubeLens-feed-builder"
+SCHEMA_VERSION = 1
+NATION = "Vietnam"  # WCA country id whose national records are listed next to the world's
+csv.field_size_limit(1 << 24)
+
+
+def fetch(url, headers=None, attempts=6, with_headers=False):
+    """GET with retry on 429 (honours Retry-After)."""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                return (response.read(), response.headers) if with_headers else response.read()
+        except urllib.error.HTTPError as error:
+            if error.code != 429 or attempt == attempts - 1:
+                raise
+            time.sleep(int(error.headers.get("Retry-After") or 0) or 2 ** (attempt + 2))
+
+
+def api(path):
+    return json.loads(fetch(API + path))
+
+
+class RemoteFile(io.RawIOBase):
+    """Read-only file over HTTP range requests, so zipfile fetches only the members it opens.
+    Reads ahead in 8 MB blocks: zipfile asks for 4 KB at a time."""
+
+    BLOCK = 8 << 20
+
+    def __init__(self, url):
+        self.url, self.pos, self.start, self.buffer = url, 0, 0, b""
+        self.size = self._total()
+
+    def _total(self):
+        _, headers = fetch(self.url, {"Range": "bytes=0-0"}, with_headers=True)
+        return int(headers["Content-Range"].rsplit("/", 1)[1])
+
+    def readable(self): return True
+    def seekable(self): return True
+    def tell(self): return self.pos
+
+    def seek(self, offset, whence=0):
+        self.pos = [offset, self.pos + offset, self.size + offset][whence]
+        return self.pos
+
+    def read(self, n=-1):
+        n = self.size - self.pos if n < 0 else min(n, self.size - self.pos)
+        if n <= 0:
+            return b""
+        if not (self.start <= self.pos and self.pos + n <= self.start + len(self.buffer)):
+            end = min(self.size, self.pos + max(n, self.BLOCK)) - 1
+            self.start, self.buffer = self.pos, fetch(self.url, {"Range": f"bytes={self.pos}-{end}"})
+        offset = self.pos - self.start
+        data = self.buffer[offset:offset + n]
+        self.pos += len(data)
+        return data
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def resolve_download(url):
+    """The export link redirects to a file host and is rate limited: resolve it once, then
+    range-read the file host directly."""
+    opener = urllib.request.build_opener(_NoRedirect)
+    request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+    try:
+        opener.open(request, timeout=60)
+    except urllib.error.HTTPError as error:
+        if error.code in (301, 302, 303, 307, 308):
+            return error.headers["Location"]
+        raise
+    return url
+
+
+def table(archive, name):
+    with archive.open(f"WCA_export_{name}.tsv") as raw:
+        yield from csv.DictReader(io.TextIOWrapper(raw, "utf-8"), delimiter="\t")
+
+
+def holders(archive, kind, rank="world_rank", people=None):
+    """event id -> WCA ids ranked first (by `rank`), only among `people` if given."""
+    result = {}
+    for row in table(archive, f"ranks_{kind}"):
+        if row[rank] == "1" and (people is None or row["person_id"] in people):
+            result.setdefault(row["event_id"], []).append(row["person_id"])
+    return result
+
+
+def nationals(archive):
+    """WCA ids of competitors who represent NATION today (sub_id 1 is the current entry)."""
+    return {row["wca_id"] for row in table(archive, "persons")
+            if row["sub_id"] == "1" and row["country_id"] == NATION}
+
+
+@functools.lru_cache(maxsize=None)
+def person_results(wca_id):
+    return api(f"/persons/{wca_id}/results")
+
+
+@functools.lru_cache(maxsize=None)
+def competition(competition_id):
+    return api(f"/competitions/{competition_id}")
+
+
+def record_result(wca_id, event, kind, value):
+    """The holder's result that set (or equalled) the record. It is flagged as a record
+    ("WR", a continent's code, or "NR"); an unflagged result of the same value is the fallback."""
+    field, flag = ("best", "regional_single_record") if kind == "single" else ("average", "regional_average_record")
+    same = [r for r in person_results(wca_id) if r["event_id"] == event and r[field] == value]
+    hits = [r for r in same if r[flag]] or same
+    if not hits:
+        sys.exit(f"no record result for {wca_id} {event} {kind} {value}")
+    return hits[-1]
+
+
+def current_records(events, values, ranked):
+    """One entry per event and kind: the record value with its holder, competition and day."""
+    records = []
+    for event in events:
+        for kind in ("single", "average"):
+            value = values.get(event["id"], {}).get(kind)
+            if value is None:
+                continue
+            candidates = []
+            for wca_id in ranked[kind].get(event["id"], []):
+                result = record_result(wca_id, event["id"], kind, value)
+                candidates.append((competition(result["competition_id"])["start_date"], result))
+            if not candidates:
+                sys.exit(f"no holder for {event['id']} {kind}")
+            date, result = max(candidates, key=lambda c: c[0])  # ties: the latest to equal it
+            records.append({
+                "event": event["id"], "eventName": event["name"], "kind": kind, "value": value,
+                "holder": result["name"], "countryCode": result["country_iso2"],
+                "competition": competition(result["competition_id"])["name"], "date": date,
+            })
+    return records
+
+
+def build(zip_url=None):
+    export = api("/export/public")
+    values = api("/records")
+    archive = zipfile.ZipFile(RemoteFile(zip_url or resolve_download(export["tsv_url"])))
+    events = sorted((r for r in table(archive, "events") if int(r["rank"]) < 900), key=lambda r: int(r["rank"]))
+    people = nationals(archive)
+    records = current_records(events, values["world_records"], {
+        "single": holders(archive, "single"), "average": holders(archive, "average")})
+    national = current_records(events, values["national_records"][NATION], {
+        kind: holders(archive, kind, "country_rank", people) for kind in ("single", "average")})
+
+    now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    return {
+        "version": SCHEMA_VERSION,
+        "updatedAt": now.isoformat().replace("+00:00", "Z"),
+        "resultsAsOf": export["export_date"],
+        "records": records,
+        "vietnamRecords": national,
+        "newCubes": [],
+    }
+
+
+def copy_links(url, out):
+    """Copies the live links.json byte for byte. If it is not published yet (404) the current
+    copy stays; a file that is not valid JSON stops the script so it is fixed on the site."""
+    try:
+        data = fetch(url)
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            raise
+        print(f"build-feed: {url} not published yet, keeping {out}")
+        return
+    links = json.loads(data)
+    if not isinstance(links, dict) or links.get("version", 1) > LINKS_VERSION:
+        sys.exit(f"build-feed: {url} is not a links.json this app reads")
+    with open(out, "wb") as f:
+        f.write(data)
+    print(f"build-feed: links.json {len(links.get('records', {}))} records, "
+          f"{len(links.get('newCubes', []))} new cubes -> {out}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--out", default="Feed/feed.json")
+    parser.add_argument("--links-url", default=LINKS_URL)
+    parser.add_argument("--links-out", default="Feed/links.json")
+    parser.add_argument("--zip-url", help="direct URL of the export zip (skips the redirect)")
+    args = parser.parse_args()
+    copy_links(args.links_url, args.links_out)
+    feed = build(args.zip_url)
+    with open(args.out, "w", encoding="utf-8") as f:
+        json.dump(feed, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"build-feed: {len(feed['records'])} world + {len(feed['vietnamRecords'])} {NATION} records, WCA export {feed['resultsAsOf']} -> {args.out}")
+
+
+if __name__ == "__main__":
+    main()

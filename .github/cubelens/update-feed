@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Replace the published feed.json with a fresh build, only when it says something new.
+
+A build is new when a record changed, or when the published results date is a week old (the app
+shows that date). A build with far fewer records stops the job: every app would show it.
+
+Usage: update-feed NEW PUBLISHED
+"""
+import datetime, json, shutil, sys
+
+LISTS = ("records", "vietnamRecords")
+REFRESH_AFTER = datetime.timedelta(days=7)
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def as_of(feed):
+    return datetime.datetime.fromisoformat(feed["resultsAsOf"].replace("Z", "+00:00"))
+
+
+def main(new_path, published_path):
+    new, old = load(new_path), load(published_path)
+    for key in LISTS:
+        before, after = len(old.get(key, [])), len(new.get(key, []))
+        if after < 0.9 * before:
+            sys.exit(f"update-feed: {key} fell from {before} to {after}, not publishing")
+    if any(new.get(key) != old.get(key) for key in ("version", *LISTS)):
+        reason = "records changed"
+    elif as_of(new) - as_of(old) >= REFRESH_AFTER:
+        reason = "the results date is a week old"
+    else:
+        print("update-feed: nothing new")
+        return
+    shutil.copyfile(new_path, published_path)
+    print(f"update-feed: {reason}, updated {published_path}")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

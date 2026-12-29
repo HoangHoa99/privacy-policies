@@ -1,0 +1,48 @@
+name: CubeLens feed
+
+# Refreshes cubelens/feed.json (the Explore tab of the CubeLens app) from the WCA every day.
+# It commits only when a record changed, or weekly to keep the shown results date current.
+# .github/cubelens/build-feed is a copy of scripts/build-feed in the app's repository.
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # the WCA export is published around 00:30 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write # pushes made with the workflow token do not rebuild Pages: ask for it
+
+concurrency:
+  group: cubelens-feed
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the feed from the WCA
+        run: >-
+          python3 .github/cubelens/build-feed
+          --out "$RUNNER_TEMP/feed.json" --links-out "$RUNNER_TEMP/links.json"
+      - name: Publish it if it says something new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/cubelens/update-feed "$RUNNER_TEMP/feed.json" cubelens/feed.json
+          if git diff --quiet -- cubelens/feed.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "CubeLens: update the Explore feed" -- cubelens/feed.json
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Check the site serves it
+        run: |
+          url=https://hoanghoa99.github.io/privacy-policies/cubelens/feed.json
+          for attempt in $(seq 30); do
+            if curl -fsS "$url" | cmp -s - cubelens/feed.json; then exit 0; fi
+            sleep 30
+          done
+          echo "The site still serves a different feed.json than the repository."
+          exit 1
