@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:08:46Z",
-  "resultsAsOf": "2026-12-17T00:30:33Z",
+  "updatedAt": "2026-12-29T10:24:02Z",
+  "resultsAsOf": "2026-12-29T00:30:12Z",
   "records": [
     {
       "event": "333",
@@ -37,11 +37,11 @@
       "event": "222",
       "eventName": "2x2x2 Cube",
       "kind": "average",
-      "value": 86,
+      "value": 83,
       "holder": "Teodor Zajder",
       "countryCode": "PL",
-      "competition": "Polish Championship 2026",
-      "date": "2026-11-20"
+      "competition": "Cube4fun Cubers Eve Żyrardów 2026",
+      "date": "2026-12-19"
     },
     {
       "event": "444",
@@ -332,6 +332,328 @@
       "countryCode": "US",
       "competition": "Please Be Quiet Reno 2025",
       "date": "2025-10-18"
+    }
+  ],
+  "vietnamRecords": [
+    {
+      "event": "333",
+      "eventName": "3x3x3 Cube",
+      "kind": "single",
+      "value": 358,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Kent Fall 2026",
+      "date": "2026-11-07"
+    },
+    {
+      "event": "333",
+      "eventName": "3x3x3 Cube",
+      "kind": "average",
+      "value": 559,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Kent Fall 2026",
+      "date": "2026-11-07"
+    },
+    {
+      "event": "222",
+      "eventName": "2x2x2 Cube",
+      "kind": "single",
+      "value": 83,
+      "holder": "Nguyễn Khang Minh",
+      "countryCode": "VN",
+      "competition": "Belgrave Open 2026",
+      "date": "2026-09-12"
+    },
+    {
+      "event": "222",
+      "eventName": "2x2x2 Cube",
+      "kind": "average",
+      "value": 144,
+      "holder": "Khôi Minh Nguyễn",
+      "countryCode": "VN",
+      "competition": "Huntington Park Fall 2026",
+      "date": "2026-12-12"
+    },
+    {
+      "event": "444",
+      "eventName": "4x4x4 Cube",
+      "kind": "single",
+      "value": 1746,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "MYHM HaNxNoi 2026",
+      "date": "2026-03-21"
+    },
+    {
+      "event": "444",
+      "eventName": "4x4x4 Cube",
+      "kind": "average",
+      "value": 2002,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "MYHM HaNxNoi 2026",
+      "date": "2026-03-21"
+    },
+    {
+      "event": "555",
+      "eventName": "5x5x5 Cube",
+      "kind": "single",
+      "value": 3195,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "555",
+      "eventName": "5x5x5 Cube",
+      "kind": "average",
+      "value": 3476,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "666",
+      "eventName": "6x6x6 Cube",
+      "kind": "single",
+      "value": 6077,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Lakewood Spring 2026",
+      "date": "2026-04-18"
+    },
+    {
+      "event": "666",
+      "eventName": "6x6x6 Cube",
+      "kind": "average",
+      "value": 6777,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "NxN in Hanoi 2025",
+      "date": "2025-04-26"
+    },
+    {
+      "event": "777",
+      "eventName": "7x7x7 Cube",
+      "kind": "single",
+      "value": 9375,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Hanoi Big Cubes 2026",
+      "date": "2026-09-27"
+    },
+    {
+      "event": "777",
+      "eventName": "7x7x7 Cube",
+      "kind": "average",
+      "value": 10129,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Hanoi Big Cubes 2026",
+      "date": "2026-09-27"
+    },
+    {
+      "event": "333bf",
+      "eventName": "3x3x3 Blindfolded",
+      "kind": "single",
+      "value": 1899,
+      "holder": "Nguyễn Tuấn Anh",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "333bf",
+      "eventName": "3x3x3 Blindfolded",
+      "kind": "average",
+      "value": 2637,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Quiet Seattle November 2025",
+      "date": "2025-11-30"
+    },
+    {
+      "event": "333fm",
+      "eventName": "3x3x3 Fewest Moves",
+      "kind": "single",
+      "value": 22,
+      "holder": "Trần Đăng Quang",
+      "countryCode": "VN",
+      "competition": "GAN WCA Oceanic Championship FMC 2026",
+      "date": "2026-11-29"
+    },
+    {
+      "event": "333fm",
+      "eventName": "3x3x3 Fewest Moves",
+      "kind": "average",
+      "value": 2333,
+      "holder": "Trần Đăng Quang",
+      "countryCode": "VN",
+      "competition": "GAN WCA Oceanic Championship FMC 2026",
+      "date": "2026-11-29"
+    },
+    {
+      "event": "333oh",
+      "eventName": "3x3x3 One-Handed",
+      "kind": "single",
+      "value": 739,
+      "holder": "Bùi Trương Nhật Huy",
+      "countryCode": "VN",
+      "competition": "HCMC Cubing Autumn 2024",
+      "date": "2024-09-21"
+    },
+    {
+      "event": "333oh",
+      "eventName": "3x3x3 One-Handed",
+      "kind": "average",
+      "value": 965,
+      "holder": "Nguyễn Hoàng Thiên Phú",
+      "countryCode": "VN",
+      "competition": "Master Cube HCMC 2026",
+      "date": "2026-12-12"
+    },
+    {
+      "event": "clock",
+      "eventName": "Clock",
+      "kind": "single",
+      "value": 240,
+      "holder": "Mai Đức Hòa",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "clock",
+      "eventName": "Clock",
+      "kind": "average",
+      "value": 312,
+      "holder": "Mai Đức Hòa",
+      "countryCode": "VN",
+      "competition": "Hanoi Winter 2024",
+      "date": "2024-12-14"
+    },
+    {
+      "event": "minx",
+      "eventName": "Megaminx",
+      "kind": "single",
+      "value": 3177,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2024",
+      "date": "2024-07-19"
+    },
+    {
+      "event": "minx",
+      "eventName": "Megaminx",
+      "kind": "average",
+      "value": 3556,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2024",
+      "date": "2024-07-19"
+    },
+    {
+      "event": "pyram",
+      "eventName": "Pyraminx",
+      "kind": "single",
+      "value": 98,
+      "holder": "Đàm Cao Thanh Tùng",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "pyram",
+      "eventName": "Pyraminx",
+      "kind": "average",
+      "value": 228,
+      "holder": "Đàm Cao Thanh Tùng",
+      "countryCode": "VN",
+      "competition": "Hanoi ChessNCube 2026",
+      "date": "2026-11-29"
+    },
+    {
+      "event": "skewb",
+      "eventName": "Skewb",
+      "kind": "single",
+      "value": 147,
+      "holder": "Phạm Trương Phát",
+      "countryCode": "VN",
+      "competition": "Arena HCMC Spring 2026",
+      "date": "2026-04-04"
+    },
+    {
+      "event": "skewb",
+      "eventName": "Skewb",
+      "kind": "average",
+      "value": 239,
+      "holder": "Nông Quốc Khánh",
+      "countryCode": "VN",
+      "competition": "Aeon Mall Long Bien 2024",
+      "date": "2024-05-25"
+    },
+    {
+      "event": "sq1",
+      "eventName": "Square-1",
+      "kind": "single",
+      "value": 514,
+      "holder": "Nguyễn Thái Bình Dương",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "sq1",
+      "eventName": "Square-1",
+      "kind": "average",
+      "value": 814,
+      "holder": "Nguyễn Thái Bình Dương",
+      "countryCode": "VN",
+      "competition": "Vietnam Championship 2026",
+      "date": "2026-08-14"
+    },
+    {
+      "event": "444bf",
+      "eventName": "4x4x4 Blindfolded",
+      "kind": "single",
+      "value": 15324,
+      "holder": "Đỗ Quang Hưng",
+      "countryCode": "VN",
+      "competition": "Shhh Seattle Fall 2026",
+      "date": "2026-12-05"
+    },
+    {
+      "event": "555bf",
+      "eventName": "5x5x5 Blindfolded",
+      "kind": "single",
+      "value": 91700,
+      "holder": "Nguyen Dao Quoc Anh",
+      "countryCode": "VN",
+      "competition": "Blind Till Nine in Vietnam 2024",
+      "date": "2024-08-10"
+    },
+    {
+      "event": "555bf",
+      "eventName": "5x5x5 Blindfolded",
+      "kind": "average",
+      "value": 98700,
+      "holder": "Nguyen Dao Quoc Anh",
+      "countryCode": "VN",
+      "competition": "Blind Till Nine in Vietnam 2024",
+      "date": "2024-08-10"
+    },
+    {
+      "event": "333mbf",
+      "eventName": "3x3x3 Multi-Blind",
+      "kind": "single",
+      "value": 830360003,
+      "holder": "Đỗ Anh Tuấn",
+      "countryCode": "VN",
+      "competition": "Don't DNF Hanoi 2024",
+      "date": "2024-03-23"
     }
   ],
   "newCubes": []
