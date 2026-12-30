@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<title>Hỗ trợ – Lịch Nhà</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg:#faf8f4; --bg2:#f2ede4; --ink:#2c2416; --muted:#7a6e5e;
+    --gold:#c4933c; --border:#e0d8cc; --radius:12px; --max:680px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1a1710; --bg2:#231f16; --ink:#f0ebe0; --muted:#9e9080; --gold:#d4a84b; --border:#3a3328; color-scheme:dark; }
+  }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  body {
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:16px; line-height:1.7;
+    padding-left:max(16px,env(safe-area-inset-left,0px));
+    padding-right:max(16px,env(safe-area-inset-right,0px));
+  }
+  .wrapper { max-width:var(--max); margin:0 auto; padding-block:60px 80px; }
+  .header { margin-bottom:48px; }
+  .app-badge {
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:999px; padding:8px 16px 8px 10px; margin-bottom:24px;
+  }
+  .app-icon {
+    width:32px; height:32px; border-radius:8px; background:var(--ink);
+    display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;
+  }
+  .app-name { font-size:13px; font-weight:600; color:var(--ink); }
+  .app-platform { font-size:11px; color:var(--muted); margin-top:1px; }
+  h1 { font-size:28px; font-weight:800; letter-spacing:-0.5px; margin-bottom:10px; }
+  .subtitle { color:var(--muted); font-size:14px; }
+  .highlight {
+    background:var(--bg2); border:1px solid var(--border); border-left:3px solid var(--gold);
+    border-radius:var(--radius); padding:16px 20px; margin-bottom:40px;
+    font-size:14px; color:var(--muted);
+  }
+  .highlight strong { color:var(--ink); }
+  section { margin-bottom:36px; }
+  h2 { font-size:15px; font-weight:700; letter-spacing:0.5px; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
+  p { font-size:15px; color:var(--ink); margin-bottom:10px; }
+  p:last-child { margin-bottom:0; }
+  ul { padding-left:20px; }
+  ul li { font-size:15px; color:var(--ink); margin-bottom:6px; }
+  .api-table { width:100%; border-collapse:collapse; font-size:14px; }
+  .api-table th {
+    text-align:left; font-size:11px; font-weight:700; letter-spacing:0.8px;
+    text-transform:uppercase; color:var(--muted); padding:8px 12px;
+    background:var(--bg2); border-bottom:1px solid var(--border);
+  }
+  .api-table td { padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:top; }
+  .api-table tr:last-child td { border-bottom:none; }
+  .tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .tag-local { background:#d4f4dd; color:#1a6630; }
+  .tag-third { background:#f6e7c8; color:#7a5310; }
+  @media (prefers-color-scheme:dark) { .tag-local { background:#1a3322; color:#5dd888; } .tag-third { background:#3a2e14; color:#e5bb63; } }
+  a { color:var(--gold); }
+  hr { border:none; border-top:1px solid var(--border); margin:40px 0; }
+  .contact { background:var(--bg2); border:1px solid var(--border); border-radius:var(--radius); padding:20px; }
+  .contact h2 { margin-bottom:8px; }
+  .contact a { color:var(--gold); text-decoration:none; }
+  .contact a:hover { text-decoration:underline; }
+  footer { margin-top:48px; font-size:13px; color:var(--muted); }
+  footer a { color:var(--gold); text-decoration:none; }
+</style>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <div class="app-badge">
+      <div class="app-icon">🏮</div>
+      <div>
+        <div class="app-name">Lịch Nhà</div>
+        <div class="app-platform">iOS App</div>
+      </div>
+    </div>
+    <h1>Hỗ trợ</h1>
+    <p class="subtitle">Support · English below</p>
+  </div>
+
+  <div class="contact">
+    <h2>Liên hệ</h2>
+    <p>Gặp lỗi, muốn góp ý hay thêm bài văn khấn? Gửi email cho chúng tôi, thường sẽ trả lời trong vài ngày:<br>
+    <strong>Email:</strong> <a href="mailto:support.shinreview5@gmail.com">support.shinreview5@gmail.com</a></p>
+  </div>
+
+  <hr>
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+    <p><strong>Tôi đã mua "Tắt quảng cáo", đổi máy hoặc cài lại thì sao?</strong><br>
+    Mở Cài đặt trong app, bấm "Khôi phục giao dịch". Dùng cùng Apple ID đã mua thì quảng cáo sẽ tắt lại, không mất thêm tiền.</p>
+    <p><strong>Tôi không nhận được thông báo nhắc.</strong><br>
+    Vào Cài đặt của iPhone → Thông báo → Lịch Nhà và bật "Cho phép thông báo". Chế độ Tập trung (Focus) hoặc Không làm phiền cũng có thể chặn thông báo.</p>
+    <p><strong>Sự kiện của tôi được lưu ở đâu?</strong><br>
+    Chỉ trên iPhone của bạn. Lịch Nhà không có tài khoản và không gửi sự kiện lên mạng, nên xoá app là mất dữ liệu.</p>
+    <p><strong>Văn khấn lấy từ đâu?</strong><br>
+    Các bài được soạn theo khuôn văn khấn cổ truyền. Phong tục mỗi vùng, mỗi nhà có thể khác; bạn cứ sửa lời cho hợp với gia đình mình.</p>
+  </section>
+
+  <hr>
+
+  <section lang="en">
+    <h2>Support (English)</h2>
+    <p>Found a bug or have a suggestion? Email <a href="mailto:support.shinreview5@gmail.com">support.shinreview5@gmail.com</a>.</p>
+    <p><strong>Restore "Remove ads":</strong> open Settings in the app and tap "Restore purchase" while signed in with the Apple ID you bought it with.</p>
+    <p><strong>No reminders:</strong> in iPhone Settings → Notifications → Lịch Nhà, turn on Allow Notifications, and check Focus modes.</p>
+    <p><strong>Your data:</strong> events stay only on your iPhone. There is no account or server, so deleting the app deletes them.</p>
+  </section>
+
+  <footer>
+    <p style="margin-top:32px;"><a href="../">Chính sách bảo mật</a> &nbsp;·&nbsp; © 2026 Lịch Nhà</p>
+  </footer>
+</div>
+</body>
+</html>
